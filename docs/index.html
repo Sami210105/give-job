@@ -1,11 +1,974 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Give Job — Job outreach workspace</title><style>:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17241f;background:#f7f8f5;font-size:14px;--ink:#17241f;--muted:#6f7a72;--green:#28634e;--border:#e1e6df;--white:#fff;--light:#f0f4ee}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #8cb4a0;outline-offset:2px}a{color:var(--green)}.shell{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}.sidebar{height:100vh;position:sticky;top:0;background:#fbfcf9;border-right:1px solid var(--border);padding:28px 18px 20px;display:flex;flex-direction:column}.brand{display:flex;gap:11px;align-items:center;font-size:21px;font-weight:750;letter-spacing:-.7px;margin:0 10px 48px}.brand-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#245c47;color:white;font-size:25px;line-height:1}.brand small{display:block;font-size:9px;color:#819187;letter-spacing:1.7px;font-weight:650;margin-top:2px}.sidebar nav{display:grid;gap:5px}.nav{display:flex;align-items:center;gap:13px;padding:12px 14px;text-align:left;border:0;border-radius:8px;background:transparent;color:#65736a;font-weight:550}.nav span{font-size:19px;width:20px;text-align:center}.nav:hover{background:#f0f3ee}.nav.active{color:#265b48;background:#e7efe8;font-weight:700}.side-bottom{margin-top:auto}.local{display:flex;gap:8px;align-items:center;color:#77877b;font-size:12px;padding:12px 10px}.online{width:7px;height:7px;background:#51aa75;border-radius:50%}.account{border-top:1px solid var(--border);display:flex;gap:10px;align-items:center;padding:16px 7px 0}.avatar{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:#dce9df;color:#35634b;font-weight:700}.account strong,.account small{display:block;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.account small{font-size:11px;color:var(--muted);margin-top:3px}.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 38px;border-bottom:1px solid var(--border);background:#fff}.crumb{color:var(--muted);font-size:13px}.crumb span{margin:0 13px;color:#bdc8bd}.crumb b{color:var(--ink)}#mainContent{max-width:1440px;margin:auto;padding:38px 38px 50px}.heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:28px}.heading h1{font-size:32px;letter-spacing:-1.3px;margin:0 0 7px;line-height:1.15}.heading p{color:var(--muted);margin:0;line-height:1.6}.actions{display:flex;gap:9px;flex-wrap:wrap}.primary,.secondary,.danger,.subtle{border-radius:8px;padding:10px 15px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;text-decoration:none;min-height:38px}.primary{background:var(--green);border:1px solid var(--green);color:#fff}.primary:hover{background:#204f3c}.secondary{background:#fff;color:#34483d;border:1px solid #dce3da}.secondary:hover{background:#f1f6f0}.danger{border:1px solid #e1cac6;background:#fff5f3;color:#a23e34}.subtle{padding:8px 10px;border:0;background:#edf3ed;color:#28634e}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:27px}.stat{background:white;border:1px solid var(--border);border-radius:12px;padding:20px;min-height:120px}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-weight:570;font-size:13px}.metric-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--light);font-size:18px;color:#396b52}.stat strong{display:block;font-size:33px;letter-spacing:-1.4px;line-height:1.1;margin:12px 0 3px}.stat small{color:var(--muted);font-size:12px}.panel{background:white;border:1px solid var(--border);border-radius:12px;overflow:hidden}.panel-head{padding:21px 23px;display:flex;align-items:center;justify-content:space-between;gap:16px}.panel-head h2{font-size:18px;margin:0;letter-spacing:-.35px}.panel-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:0 23px 17px}.search{flex:1;min-width:160px;max-width:360px}.field{display:grid;gap:7px;margin-bottom:15px}.field label,.field .label{font-weight:650;font-size:13px;color:#3e5043}.field small,.hint{color:var(--muted);font-size:12px;line-height:1.5}.input,input,textarea,select{width:100%;padding:10px 12px;border:1px solid #d9e1d6;background:white;color:#24382c;border-radius:8px;outline:none;min-width:0}.toolbar select{max-width:180px}textarea{resize:vertical;line-height:1.55}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}.table-scroll{overflow:auto}th{text-align:left;color:#6a7b6d;font-weight:600;font-size:12px;background:#f5f7f3;padding:13px 17px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}td{padding:15px 17px;border-bottom:1px solid #edf0eb;vertical-align:middle}tr:last-child td{border-bottom:0}tbody tr:hover{background:#fafcf9}.job-title{display:block;max-width:265px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-weight:700}.job-sub{display:block;color:var(--muted);font-size:11px;margin-top:4px;max-width:265px;overflow:hidden;text-overflow:ellipsis}.badge{border-radius:999px;padding:5px 9px;font-size:11px;font-weight:700;background:#f0f1ed;color:#627065;display:inline-block}.badge.ready{background:#edf0ff;color:#555c9c}.badge.draft{background:#fff1d5;color:#9a6d1f}.badge.sent,.badge.replied{background:#e1f1e5;color:#28714b}.badge.uncertain,.badge.sending{background:#ffe8df;color:#a65035}.score{font-weight:700;color:var(--green)}.empty{padding:58px 20px 62px;text-align:center}.empty-icon{width:62px;height:62px;border-radius:18px;background:#edf3ec;display:grid;place-items:center;margin:0 auto 18px;font-size:28px;color:#648a6b}.empty h3{font-size:18px;margin:0 0 8px}.empty p{color:var(--muted);margin:0 auto 20px;max-width:355px;line-height:1.6}.table-footer{padding:13px 23px;color:var(--muted);border-top:1px solid var(--border);font-size:12px}.setup-tip{margin-top:22px;background:#ecf2e8;border:1px solid #e0e8da;display:flex;align-items:center;gap:14px;padding:17px 20px;border-radius:10px}.setup-tip>div{flex:1}.setup-tip b{font-size:13px}.setup-tip p{font-size:12px;color:var(--muted);margin:4px 0 0}.resume-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.resume-card,.setting-card{padding:23px;border:1px solid var(--border);background:white;border-radius:12px}.resume-card h3,.setting-card h2{margin:0 0 8px;font-size:17px}.resume-card p,.setting-card p{color:var(--muted);line-height:1.6}.resume-card .actions{margin-top:20px}.settings-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.setting-card{margin-bottom:16px}.setting-card .field{margin-top:15px}.status-note{padding:12px 14px;background:#f2f6ef;border-radius:8px;color:#46634d;font-size:13px;line-height:1.5;margin:12px 0}.status-note.warning{background:#fff4dd;color:#8d671c}.status-note.error{background:#fcecea;color:#a14338}dialog{max-width:750px;width:calc(100% - 28px);max-height:90vh;padding:0;border:1px solid #d5ded5;border-radius:16px;box-shadow:0 20px 80px #162a2040;color:var(--ink)}dialog::backdrop{background:#152a2266;backdrop-filter:blur(2px)}.modal-head{padding:23px 26px 16px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.modal-head h2{font-size:21px;letter-spacing:-.5px;margin:0 0 5px}.modal-head p{font-size:13px;color:var(--muted);margin:0}.icon-btn{background:#f1f4ef;border:0;border-radius:8px;min-width:34px;min-height:34px;font-size:23px;color:#53685a;line-height:1}.modal-body{padding:22px 26px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border);margin-top:17px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.tabbar{display:flex;gap:4px;border-bottom:1px solid var(--border);margin-bottom:18px}.tab{background:none;padding:10px 12px;border:0;border-bottom:2px solid transparent;color:#718076;font-weight:650}.tab.active{border-color:var(--green);color:var(--green)}.match{padding:13px 15px;border:1px solid var(--border);border-radius:9px;margin:9px 0}.match-title{display:flex;justify-content:space-between;gap:10px;font-weight:700}.progress{height:6px;margin:10px 0;background:#e6ebe5;border-radius:9px;overflow:hidden}.progress div{background:#5e9877;height:100%}.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.chip{font-size:11px;padding:4px 7px;border-radius:5px;background:#eaf3ea;color:#396a46}.chip.miss{background:#f3f2ee;color:#7e786d}#toast{display:none;position:fixed;right:25px;bottom:25px;z-index:1000;max-width:400px;padding:14px 18px;border-radius:10px;color:white;background:#274b38;box-shadow:0 8px 30px #102a2226;line-height:1.5}#toast.show{display:block}#toast.error{background:#9b3e34}.check{display:flex;align-items:start;gap:9px;line-height:1.5;font-size:13px;margin:14px 0}.check input{width:auto;margin:3px 0}.mono{font-family:monospace;font-size:12px;overflow-wrap:anywhere}.file-upload{display:grid;place-items:center;padding:32px 20px;border:2px dashed #cddccd;border-radius:10px;background:#f8fbf7;text-align:center;gap:8px}.file-upload input{background:transparent;border:0;max-width:350px}.file-upload strong{font-size:15px}.file-upload small{color:var(--muted)}@media(max-width:1050px){.shell{grid-template-columns:190px minmax(0,1fr)}.sidebar{padding:22px 12px}.brand{margin-left:4px}.stats{grid-template-columns:repeat(2,1fr)}#mainContent{padding:28px 23px}.topbar{padding:0 23px}.heading{flex-wrap:wrap}.settings-grid{grid-template-columns:1fr}}@media(max-width:650px){.shell{display:block}.sidebar{position:static;height:auto;padding:14px;flex-direction:row;gap:12px;align-items:center;flex-wrap:wrap}.brand{margin:0;font-size:18px}.brand-mark{width:30px;height:30px;font-size:20px}.brand small,.side-bottom{display:none}.sidebar nav{display:flex;gap:3px;width:100%}.nav{padding:9px 10px;font-size:12px;gap:5px;flex:1;justify-content:center}.topbar{height:58px;padding:0 17px}.connect{font-size:12px;padding:8px 9px}#mainContent{padding:22px 15px}.heading h1{font-size:27px}.stat{padding:14px;min-height:100px}.stat strong{font-size:27px}.stats{gap:10px}.panel-head{padding:17px}.toolbar{padding:0 17px 15px}.form-grid{grid-template-columns:1fr}.modal-body,.modal-head{padding:18px}.heading .actions{width:100%}.heading .actions>*{flex:1}.setup-tip{align-items:start;flex-wrap:wrap}}
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Give Job — Job outreach workspace</title>
+    <style>:root {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #17241f;
+  background: #f7f8f5;
+  font-size: 14px;
+  --ink: #17241f;
+  --muted: #6f7a72;
+  --green: #28634e;
+  --border: #e1e6df;
+  --white: #fff;
+  --light: #f0f4ee;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #8cb4a0;
+  outline-offset: 2px;
+}
+a {
+  color: var(--green);
+}
+.shell {
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+  min-height: 100vh;
+}
+.sidebar {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: #fbfcf9;
+  border-right: 1px solid var(--border);
+  padding: 28px 18px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.brand {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  margin: 0 10px 48px;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  background: #245c47;
+  color: white;
+  font-size: 25px;
+  line-height: 1;
+}
+.brand small {
+  display: block;
+  font-size: 9px;
+  color: #819187;
+  letter-spacing: 1.7px;
+  font-weight: 650;
+  margin-top: 2px;
+}
+.sidebar nav {
+  display: grid;
+  gap: 5px;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 14px;
+  text-align: left;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #65736a;
+  font-weight: 550;
+}
+.nav span {
+  font-size: 19px;
+  width: 20px;
+  text-align: center;
+}
+.nav:hover {
+  background: #f0f3ee;
+}
+.nav.active {
+  color: #265b48;
+  background: #e7efe8;
+  font-weight: 700;
+}
+.side-bottom {
+  margin-top: auto;
+}
+.local {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #77877b;
+  font-size: 12px;
+  padding: 12px 10px;
+}
+.online {
+  width: 7px;
+  height: 7px;
+  background: #51aa75;
+  border-radius: 50%;
+}
+.account {
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 16px 7px 0;
+}
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #dce9df;
+  color: #35634b;
+  font-weight: 700;
+}
+.account strong,
+.account small {
+  display: block;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account small {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.topbar {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 38px;
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+.crumb {
+  color: var(--muted);
+  font-size: 13px;
+}
+.crumb span {
+  margin: 0 13px;
+  color: #bdc8bd;
+}
+.crumb b {
+  color: var(--ink);
+}
+#mainContent {
+  max-width: 1440px;
+  margin: auto;
+  padding: 38px 38px 50px;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+.heading h1 {
+  font-size: 32px;
+  letter-spacing: -1.3px;
+  margin: 0 0 7px;
+  line-height: 1.15;
+}
+.heading p {
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.6;
+}
+.actions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.primary,
+.secondary,
+.danger,
+.subtle {
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  text-decoration: none;
+  min-height: 38px;
+}
+.primary {
+  background: var(--green);
+  border: 1px solid var(--green);
+  color: #fff;
+}
+.primary:hover {
+  background: #204f3c;
+}
+.secondary {
+  background: #fff;
+  color: #34483d;
+  border: 1px solid #dce3da;
+}
+.secondary:hover {
+  background: #f1f6f0;
+}
+.danger {
+  border: 1px solid #e1cac6;
+  background: #fff5f3;
+  color: #a23e34;
+}
+.subtle {
+  padding: 8px 10px;
+  border: 0;
+  background: #edf3ed;
+  color: #28634e;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 27px;
+}
+.stat {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 120px;
+}
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-weight: 570;
+  font-size: 13px;
+}
+.metric-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--light);
+  font-size: 18px;
+  color: #396b52;
+}
+.stat strong {
+  display: block;
+  font-size: 33px;
+  letter-spacing: -1.4px;
+  line-height: 1.1;
+  margin: 12px 0 3px;
+}
+.stat small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.panel-head {
+  padding: 21px 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.panel-head h2 {
+  font-size: 18px;
+  margin: 0;
+  letter-spacing: -0.35px;
+}
+.panel-head p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 23px 17px;
+}
+.search {
+  flex: 1;
+  min-width: 160px;
+  max-width: 360px;
+}
+.field {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+.field label,
+.field .label {
+  font-weight: 650;
+  font-size: 13px;
+  color: #3e5043;
+}
+.field small,
+.hint {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.input,
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d9e1d6;
+  background: white;
+  color: #24382c;
+  border-radius: 8px;
+  outline: none;
+  min-width: 0;
+}
+.toolbar select {
+  max-width: 180px;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.55;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.table-scroll {
+  overflow: auto;
+}
+th {
+  text-align: left;
+  color: #6a7b6d;
+  font-weight: 600;
+  font-size: 12px;
+  background: #f5f7f3;
+  padding: 13px 17px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+td {
+  padding: 15px 17px;
+  border-bottom: 1px solid #edf0eb;
+  vertical-align: middle;
+}
+tr:last-child td {
+  border-bottom: 0;
+}
+tbody tr:hover {
+  background: #fafcf9;
+}
+.job-title {
+  display: block;
+  max-width: 265px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-weight: 700;
+}
+.job-sub {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 4px;
+  max-width: 265px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.badge {
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #f0f1ed;
+  color: #627065;
+  display: inline-block;
+}
+.badge.ready {
+  background: #edf0ff;
+  color: #555c9c;
+}
+.badge.draft {
+  background: #fff1d5;
+  color: #9a6d1f;
+}
+.badge.sent,
+.badge.replied {
+  background: #e1f1e5;
+  color: #28714b;
+}
+.badge.uncertain,
+.badge.sending {
+  background: #ffe8df;
+  color: #a65035;
+}
+.score {
+  font-weight: 700;
+  color: var(--green);
+}
+.empty {
+  padding: 58px 20px 62px;
+  text-align: center;
+}
+.empty-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  background: #edf3ec;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  font-size: 28px;
+  color: #648a6b;
+}
+.empty h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+.empty p {
+  color: var(--muted);
+  margin: 0 auto 20px;
+  max-width: 355px;
+  line-height: 1.6;
+}
+.table-footer {
+  padding: 13px 23px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+}
+.setup-tip {
+  margin-top: 22px;
+  background: #ecf2e8;
+  border: 1px solid #e0e8da;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 20px;
+  border-radius: 10px;
+}
+.setup-tip > div {
+  flex: 1;
+}
+.setup-tip b {
+  font-size: 13px;
+}
+.setup-tip p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.resume-card,
+.setting-card {
+  padding: 23px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 12px;
+}
+.resume-card h3,
+.setting-card h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+.resume-card p,
+.setting-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.resume-card .actions {
+  margin-top: 20px;
+}
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 18px;
+}
+.setting-card {
+  margin-bottom: 16px;
+}
+.setting-card .field {
+  margin-top: 15px;
+}
+.status-note {
+  padding: 12px 14px;
+  background: #f2f6ef;
+  border-radius: 8px;
+  color: #46634d;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+.status-note.warning {
+  background: #fff4dd;
+  color: #8d671c;
+}
+.status-note.error {
+  background: #fcecea;
+  color: #a14338;
+}
+dialog {
+  max-width: 750px;
+  width: calc(100% - 28px);
+  max-height: 90vh;
+  padding: 0;
+  border: 1px solid #d5ded5;
+  border-radius: 16px;
+  box-shadow: 0 20px 80px #162a2040;
+  color: var(--ink);
+}
+dialog::backdrop {
+  background: #152a2266;
+  backdrop-filter: blur(2px);
+}
+.modal-head {
+  padding: 23px 26px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.modal-head h2 {
+  font-size: 21px;
+  letter-spacing: -0.5px;
+  margin: 0 0 5px;
+}
+.modal-head p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+.icon-btn {
+  background: #f1f4ef;
+  border: 0;
+  border-radius: 8px;
+  min-width: 34px;
+  min-height: 34px;
+  font-size: 23px;
+  color: #53685a;
+  line-height: 1;
+}
+.modal-body {
+  padding: 22px 26px;
+}
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  margin-top: 17px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+.tabbar {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+.tab {
+  background: none;
+  padding: 10px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #718076;
+  font-weight: 650;
+}
+.tab.active {
+  border-color: var(--green);
+  color: var(--green);
+}
+.match {
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  margin: 9px 0;
+}
+.match-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 700;
+}
+.progress {
+  height: 6px;
+  margin: 10px 0;
+  background: #e6ebe5;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.progress div {
+  background: #5e9877;
+  height: 100%;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 7px;
+}
+.chip {
+  font-size: 11px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: #eaf3ea;
+  color: #396a46;
+}
+.chip.miss {
+  background: #f3f2ee;
+  color: #7e786d;
+}
+#toast {
+  display: none;
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 1000;
+  max-width: 400px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: white;
+  background: #274b38;
+  box-shadow: 0 8px 30px #102a2226;
+  line-height: 1.5;
+}
+#toast.show {
+  display: block;
+}
+#toast.error {
+  background: #9b3e34;
+}
+.check {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  line-height: 1.5;
+  font-size: 13px;
+  margin: 14px 0;
+}
+.check input {
+  width: auto;
+  margin: 3px 0;
+}
+.mono {
+  font-family: monospace;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.file-upload {
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  border: 2px dashed #cddccd;
+  border-radius: 10px;
+  background: #f8fbf7;
+  text-align: center;
+  gap: 8px;
+}
+.file-upload input {
+  background: transparent;
+  border: 0;
+  max-width: 350px;
+}
+.file-upload strong {
+  font-size: 15px;
+}
+.file-upload small {
+  color: var(--muted);
+}
+@media (max-width: 1050px) {
+  .shell {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+  .sidebar {
+    padding: 22px 12px;
+  }
+  .brand {
+    margin-left: 4px;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #mainContent {
+    padding: 28px 23px;
+  }
+  .topbar {
+    padding: 0 23px;
+  }
+  .heading {
+    flex-wrap: wrap;
+  }
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .shell {
+    display: block;
+  }
+  .sidebar {
+    position: static;
+    height: auto;
+    padding: 14px;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .brand {
+    margin: 0;
+    font-size: 18px;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+  }
+  .brand small,
+  .side-bottom {
+    display: none;
+  }
+  .sidebar nav {
+    display: flex;
+    gap: 3px;
+    width: 100%;
+  }
+  .nav {
+    padding: 9px 10px;
+    font-size: 12px;
+    gap: 5px;
+    flex: 1;
+    justify-content: center;
+  }
+  .topbar {
+    height: 58px;
+    padding: 0 17px;
+  }
+  .connect {
+    font-size: 12px;
+    padding: 8px 9px;
+  }
+  #mainContent {
+    padding: 22px 15px;
+  }
+  .heading h1 {
+    font-size: 27px;
+  }
+  .stat {
+    padding: 14px;
+    min-height: 100px;
+  }
+  .stat strong {
+    font-size: 27px;
+  }
+  .stats {
+    gap: 10px;
+  }
+  .panel-head {
+    padding: 17px;
+  }
+  .toolbar {
+    padding: 0 17px 15px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-body,
+  .modal-head {
+    padding: 18px;
+  }
+  .heading .actions {
+    width: 100%;
+  }
+  .heading .actions > * {
+    flex: 1;
+  }
+  .setup-tip {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+}
+.template-settings {
+  margin-top: 2px;
+}
+.template-settings code {
+  font-size: 12px;
+  background: var(--light);
+  padding: 2px 4px;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+.template-list {
+  margin: 18px 0;
+}
+.template-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.template-row:first-child {
+  border-top: 1px solid var(--border);
+}
+.template-row strong {
+  overflow-wrap: anywhere;
+}
+.improvement-points {
+  margin: 10px 0 0;
+  padding-left: 19px;
+}
+.improvement-points li + li {
+  margin-top: 4px;
+}
+@media (max-width: 650px) {
+  .template-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.outreach-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(240px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.research-panel {
+  padding: 20px;
+  border: 1px solid #d8dfd3;
+  border-radius: 10px;
+  position: sticky;
+  top: 0;
+}
+.research-panel li {
+  margin: 12px 0;
+  line-height: 1.5;
+}
+dialog:has(.outreach-workspace) {
+  width: min(1100px, 95vw);
+  max-width: 95vw;
+}
+@media (max-width: 760px) {
+  .outreach-workspace {
+    grid-template-columns: 1fr;
+  }
+  .research-panel {
+    position: static;
+  }
+}
 
 .demo-banner{background:#e8f1e8;border:1px solid #b9d3bf;color:#174b30;padding:12px 18px;border-radius:10px;margin:16px 24px 0;font-size:13px;line-height:1.5}.demo-banner a{color:#174b30;font-weight:700;text-decoration:underline}@media(max-width:640px){.demo-banner{margin:12px}}
-[hidden]{display:none!important}.login-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f4f7f2}.login-card{width:min(100%,430px);background:white;border:1px solid #dce5dc;border-radius:20px;padding:44px 36px;box-shadow:0 12px 48px #174b3010}.login-card h1{font-size:32px;margin:30px 0 10px;line-height:1.15}.login-card p{color:#64736a;line-height:1.65;font-size:14px}.login-card button{margin:24px 0 4px;width:100%;display:flex;justify-content:center;align-items:center;gap:12px;font-size:15px;padding:14px}.google-mark{font-weight:800;font-size:19px;color:#4285f4}.login-error{min-height:22px;font-size:13px!important;color:#8e3930!important}.login-help{border-top:1px solid #e2e9e4;padding-top:17px;margin-top:24px}.login-help a{font-weight:700;color:#245c47;text-decoration:underline}.account-actions{display:flex;align-items:center;gap:10px}.account-email{font-size:12px;color:#64736a;max-width:210px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:600px){.account-email{display:none}.login-card{padding:32px 24px}}</style></head>
-<body><section id="loginGate" class="login-gate"><div class="login-card"><div class="brand"><span class="brand-mark">↗</span><div>Give Job<small>JOB OUTREACH</small></div></div><h1>Welcome to Give Job</h1><p>Sign in with your Google account to open your job outreach workspace.</p><button class="secondary" id="googleLogin" type="button"><span class="google-mark">G</span> Continue with Google</button><p id="loginMessage" role="status" class="login-error" aria-live="polite"></p><div class="login-help"><p>We only request basic Google profile information. Your Gmail inbox and sending permissions are not requested.</p><p>Try the hosted workspace, or <a href="https://github.com/Sami210105/give-job#quick-start-windows-powershell">run the full app locally</a>.</p></div></div></section><div class="shell" hidden><aside class="sidebar"><div class="brand"><span class="brand-mark">↗</span><div>Give Job<small>JOB OUTREACH</small></div></div><nav><button class="nav active" data-page="jobs"><span>▤</span> Applications</button><button class="nav" data-page="resumes"><span>▧</span> Resumes</button><button class="nav" data-page="settings"><span>⚙</span> Settings</button></nav><div class="side-bottom"><div class="local"><span class="online"></span> Local workspace</div><div class="account"><div class="avatar" id="avatar">GJ</div><div><strong id="accountName">Your workspace</strong><small id="gmailStatus">Gmail disconnected</small></div></div></div></aside>
-<main><header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="breadcrumb">Applications</b></div><div class="account-actions"><span class="account-email" id="signedInEmail"></span><button class="secondary connect" id="topConnect">Gmail (local only)</button><button class="secondary" id="signOut">Sign out</button></div></header><div class="demo-banner"><strong>Interactive demo</strong> · Your Google identity is used for this browser session. Sample resumes and local template drafting; no real Gmail delivery, PDF parsing, scraping or MiniLM. Changes reset when you sign out or reload. <a href="https://github.com/Sami210105/give-job#quick-start-windows-powershell">Run the full app locally</a>.</div><section id="mainContent"></section></main></div>
-<dialog id="modal"><div class="modal-head"><div><h2 id="modalTitle"></h2><p id="modalSubtitle"></p></div><button class="icon-btn" id="closeModal" aria-label="Close dialog">×</button></div><div id="modalContent"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script src="./auth-config.js"></script><script src="https://accounts.google.com/gsi/client" async defer></script><script>
+[hidden]{display:none!important}.login-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f4f7f2}.login-card{width:min(100%,430px);background:white;border:1px solid #dce5dc;border-radius:20px;padding:44px 36px;box-shadow:0 12px 48px #174b3010}.login-card h1{font-size:32px;margin:30px 0 10px;line-height:1.15}.login-card p{color:#64736a;line-height:1.65;font-size:14px}.login-card button{margin:24px 0 4px;width:100%;display:flex;justify-content:center;align-items:center;gap:12px;font-size:15px;padding:14px}.google-mark{font-weight:800;font-size:19px;color:#4285f4}.login-error{min-height:22px;font-size:13px!important;color:#8e3930!important}.login-help{border-top:1px solid #e2e9e4;padding-top:17px;margin-top:24px}.login-help a{font-weight:700;color:#245c47;text-decoration:underline}.account-actions{display:flex;align-items:center;gap:10px}.account-email{font-size:12px;color:#64736a;max-width:210px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:600px){.account-email{display:none}.login-card{padding:32px 24px}}</style>
+  </head>
+  <body><section id="loginGate" class="login-gate"><div class="login-card"><div class="brand"><span class="brand-mark">↗</span><div>Give Job<small>JOB OUTREACH</small></div></div><h1>Welcome to Give Job</h1><p>Sign in with your Google account to open your job outreach workspace.</p><button class="secondary" id="googleLogin" type="button"><span class="google-mark">G</span> Continue with Google</button><p id="loginMessage" role="status" class="login-error" aria-live="polite"></p><div class="login-help"><p>We only request basic Google profile information. Your Gmail inbox and sending permissions are not requested.</p><p>Try the hosted workspace, or <a href="./">run the full app locally</a>.</p></div></div></section><div class="shell" hidden>
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">↗</span>
+          <div>Give Job<small>JOB OUTREACH</small></div>
+        </div>
+        <nav>
+          <button class="nav active" data-page="jobs">
+            <span>▤</span> Applications</button
+          ><button class="nav" data-page="resumes">
+            <span>▧</span> Resumes</button
+          ><button class="nav" data-page="settings">
+            <span>⚙</span> Settings
+          </button>
+        </nav>
+        <div class="side-bottom">
+          <div class="local"><span class="online"></span> Local workspace</div>
+          <div class="account">
+            <div class="avatar" id="avatar">GJ</div>
+            <div>
+              <strong id="accountName">Your workspace</strong
+              ><small id="gmailStatus">Gmail disconnected</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <main>
+        <header class="topbar">
+          <div class="crumb">
+            Workspace <span>/</span> <b id="breadcrumb">Applications</b>
+          </div>
+          <div class="account-actions"><span id="signedInEmail"></span><button class="secondary" id="topConnect">Gmail (local only)</button><button class="secondary" id="signOut">Sign out</button></div>
+        </header>
+        <div class="demo-banner"><strong>Interactive demo</strong> · Your Google identity is used for this browser session. Sample resumes and local template drafting; no real Gmail delivery, PDF parsing, scraping or MiniLM. Changes reset when you sign out or reload. <a href="./">Run the full app locally</a>.</div><section id="mainContent"></section>
+      </main>
+    </div>
+    <dialog id="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalSubtitle"></p>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close dialog">
+          ×
+        </button>
+      </div>
+      <div id="modalContent"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="./auth-config.js"></script><script src="https://accounts.google.com/gsi/client" async defer></script><script>
 let signedIn=false;
 const profile={name:'',intro:'',github:'',portfolio:''};
 const resumes=[
@@ -33,13 +996,14 @@ function rankDemo(j){
 const clone=x=>JSON.parse(JSON.stringify(x));
 async function demoApi(path,method='GET',data={}){
  if(!signedIn)throw Error('Sign in with Google first.');
- if(path==='/api/state')return clone({profile,resumes,jobs,gmail_connected:false,gmail_configured:false,ai_provider:'semantic',ai_configured:false});
+ if(path==='/api/state')return clone({profile,resumes,jobs,templates:[{name:'Sample introduction',body:'Hi {{company}} team'}],gmail_connected:false,gmail_configured:false,ai_provider:'semantic',ai_configured:false});
  if(path==='/api/profile'&&method==='PUT'){Object.assign(profile,data);return {ok:true};}
  if(path==='/api/jobs'&&method==='POST')return {added:addDemo(data)?1:0};
  if(/^\/api\/resumes\/\d+$/.test(path)&&method==='DELETE'){const id=Number(path.split('/').pop());if(jobs.some(j=>j.resume_id===id))throw Error('This sample resume is used in a draft.');const i=resumes.findIndex(r=>r.id===id);if(i>=0)resumes.splice(i,1);return {ok:true};}
- const m=path.match(/^\/api\/jobs\/(\d+)(?:\/(\w+))?$/);
+ const m=path.match(/^\/api\/jobs\/(\d+)(?:\/([\w-]+))?$/);
  const j=m&&jobs.find(x=>x.id===+m[1]);
  if(!j)throw Error('This feature requires the local version of Give Job.');
+ if(m[2]==='company-research')return method==='POST'?{queued:false}:{points:['JD: Build and evaluate the sample technical project.'],pending:false,needs_url:false};
  if(m[2]==='match')return rankDemo(j);
  if(m[2]==='fetch')throw Error('Live job fetching requires the local backend. Paste a sample description instead.');
  if(m[2]==='status'){j.status=data.status;return {ok:true};}
@@ -62,45 +1026,746 @@ function demoExport(){
  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));const a=document.createElement('a');a.href=url;a.download='give-job-demo.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
-'use strict';
-const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const icons={new:'○',ready:'◈',draft:'✎',sent:'✓',replied:'↗',skipped:'–',sending:'…',uncertain:'!'};
-let state={jobs:[],resumes:[],profile:{}},page='jobs',filter='all',search='',toastTimer;
-const statusName=s=>({new:'Not reviewed',ready:'Ready to draft',draft:'Draft ready',sent:'Sent',replied:'Replied',skipped:'Skipped',sending:'Sending',uncertain:'Check Gmail'}[s]||s);
+"use strict";
+const $ = (s) => document.querySelector(s),
+  esc = (v) =>
+    String(v ?? "").replace(
+      /[&<>"']/g,
+      (c) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[c],
+    );
+const icons = {
+  new: "○",
+  ready: "◈",
+  draft: "✎",
+  sent: "✓",
+  replied: "↗",
+  skipped: "–",
+  sending: "…",
+  uncertain: "!",
+};
+let state = { jobs: [], resumes: [], profile: {} },
+  page = "jobs",
+  filter = "all",
+  search = "",
+  toastTimer;
+const statusName = (s) =>
+  ({
+    new: "Not reviewed",
+    ready: "Ready to draft",
+    draft: "Draft ready",
+    sent: "Sent",
+    replied: "Replied",
+    skipped: "Skipped",
+    sending: "Sending",
+    uncertain: "Check Gmail",
+  })[s] || s;
 async function api(path,method='GET',data={}){return demoApi(path,method,data);}
-function notify(message,error=false){const t=$('#toast');t.textContent=message;t.className='show'+(error?' error':'');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className='',6500);}
-async function refresh(){state=await api('/api/state');$('#accountName').textContent=state.profile.name||'Your workspace';$('#avatar').textContent=(state.profile.name||'Give Job').split(/\s+/).map(x=>x[0]).slice(0,2).join('').toUpperCase();$('#gmailStatus').textContent=state.gmail_connected?'Gmail connected':'Signed in with Google';$('#topConnect').textContent=state.gmail_connected?'✓ Gmail connected':'Gmail (local only)';render();}
-function heading(title,desc,actions=''){return `<div class="heading"><div><h1>${title}</h1><p>${desc}</p></div><div class="actions">${actions}</div></div>`;}
-function field(label,name,value='',placeholder='',type='text'){return `<div class="field"><label for="${name}">${label}</label><input id="${name}" name="${name}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}"></div>`;}
-function area(label,name,value='',placeholder='',rows=5){return `<div class="field"><label for="${name}">${label}</label><textarea id="${name}" name="${name}" rows="${rows}" placeholder="${esc(placeholder)}">${esc(value)}</textarea></div>`;}
-function btn(label,cls='primary',attrs=''){return `<button type="button" class="${cls}" ${attrs}>${label}</button>`;}
-function formData(form){return Object.fromEntries(new FormData(form));}
-function modal(title,sub,content){$('#modalTitle').textContent=title;$('#modalSubtitle').textContent=sub;$('#modalContent').innerHTML=`<div class="modal-body">${content}</div>`;if(!$('#modal').open)$('#modal').showModal();}
-function close(){if($('#modal').open)$('#modal').close();}
-function go(next){page=next;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#breadcrumb').textContent=({jobs:'Applications',resumes:'Resumes',settings:'Settings'})[page];render();}
-async function act(button,fn){if(button.disabled)return;const old=button.textContent;button.disabled=true;button.textContent='Working…';try{await fn()}catch(e){notify(e.message,true)}finally{button.disabled=false;button.textContent=old;}}
-function stats(){let j=state.jobs;return [['Applications',j.length,'▤','Total job listings'],['Awaiting review',j.filter(x=>['new','ready'].includes(x.status)).length,'◷','Descriptions & matching'],['Drafts ready',j.filter(x=>x.status==='draft').length,'✎','Ready for your review'],['Sent',j.filter(x=>['sent','replied'].includes(x.status)).length,'↗',`${j.filter(x=>x.status==='replied').length} replies recorded`]].map(([label,n,ico,sub])=>`<div class="stat"><div class="stat-top">${label}<span class="metric-icon">${ico}</span></div><strong>${n}</strong><small>${sub}</small></div>`).join('');}
-function displayTitle(j){return j.title||'Untitled job';}
-function host(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch{return url;}}
-function renderRows(){const rows=state.jobs.filter(j=>(filter==='all'||j.status===filter)&&`${j.title} ${j.company} ${j.email} ${j.url}`.toLowerCase().includes(search.toLowerCase()));$('#jobTable').innerHTML=rows.length?`<div class="table-scroll"><table><thead><tr><th>Role / company</th><th>Recipient</th><th>Status</th><th>Match</th><th></th></tr></thead><tbody>${rows.map(j=>`<tr><td><span class="job-title" title="${esc(displayTitle(j))}">${esc(displayTitle(j))}</span><span class="job-sub">${esc(j.company||host(j.url))}</span></td><td><span class="job-sub" title="${esc(j.email)}">${esc(j.email)}</span></td><td><span class="badge ${esc(j.status)}">${icons[j.status]||''} ${statusName(j.status)}</span></td><td>${j.match_score==null?'—':`<span class="score">${j.match_score}%</span>`}</td><td>${btn('Open →','subtle',`data-job="${j.id}"`)}</td></tr>`).join('')}</tbody></table></div><div class="table-footer">Showing ${rows.length} of ${state.jobs.length} applications</div>`:`<div class="empty"><div class="empty-icon">${state.jobs.length?'⌕':'▤'}</div><h3>${state.jobs.length?'No matching applications':'Start your job search'}</h3><p>${state.jobs.length?'Try another status or search term.':'Import fictional samples or add a job manually to explore the workflow.'}</p>${state.jobs.length?'':btn('+ Import samples','primary','id="emptyImport"')}</div>`;document.querySelectorAll('[data-job]').forEach(b=>b.onclick=()=>openJob(+b.dataset.job));if($('#emptyImport'))$('#emptyImport').onclick=demoImport;}
-function renderJobs(){ $('#mainContent').innerHTML=heading('Applications','Organize opportunities, tailor your outreach, and track every application.',`${btn('↓ Export','secondary','id="exportBtn"')}${btn('✦ Prepare all','secondary','id="prepareBtn"')}${btn('+ Add job','secondary','id="addBtn"')}${btn('↑ Import samples','primary','id="importBtn"')}`)+`<div class="stats">${stats()}</div><div class="panel"><div class="panel-head"><div><h2>Job pipeline</h2><p>From job listing to a personalized application.</p></div></div><div class="toolbar"><input class="search" id="search" placeholder="⌕  Search jobs or companies" value="${esc(search)}" aria-label="Search jobs"><select id="filter" aria-label="Filter status"><option value="all">All statuses</option>${Object.keys(icons).map(s=>`<option value="${s}" ${filter===s?'selected':''}>${statusName(s)}</option>`).join('')}</select></div><div id="jobTable"></div></div>${!state.resumes.length||!state.profile.name?`<div class="setup-tip"><span class="metric-icon">✦</span><div><b>Complete your application profile</b><p>Add a name, introduction and PDF resumes to generate your first personalized draft.</p></div>${btn('Get started →','secondary','id="setupBtn"')}</div>`:''}`;$('#search').oninput=e=>{search=e.target.value;renderRows()};$('#filter').onchange=e=>{filter=e.target.value;renderRows()};$('#importBtn').onclick=demoImport;$('#prepareBtn').onclick=prepareAll;$('#addBtn').onclick=openAdd;$('#exportBtn').onclick=demoExport;if($('#setupBtn'))$('#setupBtn').onclick=()=>go(state.profile.name?'resumes':'settings');renderRows();}
-function renderResumes(){ $('#mainContent').innerHTML=heading('Resume library','Keep tailored resume versions on hand. These are fictional sample resumes; upload real PDFs in the local app.',btn('+ Upload resume','primary','id="uploadResume"'))+(state.resumes.length?`<div class="resume-grid">${state.resumes.map(r=>`<div class="resume-card"><div class="empty-icon" style="margin:0 0 16px;width:45px;height:45px;font-size:22px">▧</div><h3>${esc(r.label)}</h3><p>${esc(r.filename)}<br>${r.text_length.toLocaleString()} characters extracted</p><div class="actions">${btn('Remove','danger',`data-remove="${r.id}"`)}</div></div>`).join('')}</div>`:`<div class="panel empty"><div class="empty-icon">▧</div><h3>Add your first resume</h3><p>Upload different versions, such as AI/ML and Software Engineering, to match each role.</p>${btn('+ Upload resume','primary','id="emptyResume"')}</div>`);$('#uploadResume').onclick=()=>notify('PDF upload and parsing require the local app. This demo uses fictional sample resumes.',true);if($('#emptyResume'))$('#emptyResume').onclick=uploadResume;document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Remove this local resume file?'))act(b,async()=>{await api(`/api/resumes/${b.dataset.remove}`,'DELETE');await refresh();notify('Resume removed.');})});}
-function renderSettings(){const p=state.profile;$('#mainContent').innerHTML=heading('Settings','Manage your profile and integrations for this local workspace.')+`<div class="settings-grid"><section class="setting-card"><h2>Application profile</h2><p>Your introduction and links are used when writing drafts.</p><form id="profileForm">${field('Full name','name',p.name,'e.g. Sam Taylor')}${area('Professional introduction','intro',p.intro,'Your degree, experience and what you are looking for.',5)}${field('GitHub URL','github',p.github,'https://github.com/username')}${field('Portfolio URL','portfolio',p.portfolio,'https://yourportfolio.dev')}<button class="primary" type="submit">Save profile</button></form></section><div><section class="setting-card"><h2>Gmail integration</h2><p>${state.gmail_connected?'Connected for this server session.':state.gmail_configured?'OAuth credentials are configured. Connect your Gmail account to send reviewed drafts.':'Real Gmail delivery is available only when running the local app. This hosted demo cannot connect to Gmail.'}</p>${state.gmail_connected?btn('Disconnect Gmail','secondary','id="disconnect"'):btn('Gmail (local only)','primary','id="connect"')}<div class="status-note">Send-only permission. No inbox access. Reply status is recorded manually.</div></section><section class="setting-card"><h2>AI personalization</h2><p>${state.ai_provider==='semantic'?(state.ai_configured?'Local semantic matching (MiniLM). No API key or Ollama required.':'This demo uses simple keyword matching. The local app supports offline MiniLM.'):state.ai_provider==='ollama'?`Local Ollama model: <b>${esc(state.ai_model||'llama3.2')}</b>. No API key is needed. Start Ollama before generating.`:state.ai_configured?'An OpenAI key is configured. You may opt in per draft.':'Set AI_PROVIDER=ollama for local generation, or configure your own OpenAI key.'}</p><div class="status-note">${state.ai_provider==='semantic'?'Ranks existing resume facts locally. First use loads the model and may take a minute; later matches are much faster. Templates remain available.':state.ai_provider==='ollama'?'Model inference runs on this computer. Resume text stays local. The template mode remains available even if Ollama is offline.':'Cloud AI mode sends the selected resume text, profile and job description to OpenAI only when explicitly selected.'}</div></section></div></div>`;$('#profileForm').onsubmit=e=>{e.preventDefault();act(e.submitter,async()=>{await api('/api/profile','PUT',formData(e.currentTarget));await refresh();notify('Profile saved.');})};if($('#connect'))$('#connect').onclick=connectGmail;if($('#disconnect'))$('#disconnect').onclick=e=>act(e.currentTarget,async()=>{await api('/api/gmail/disconnect','POST');await refresh();notify('Signed in with Google.');});}
-function render(){if(page==='jobs')renderJobs();else if(page==='resumes')renderResumes();else renderSettings();}
-function connectGmail(){notify('Gmail OAuth and real email delivery require the local app. No email can be sent here.',true);}function uploadResume(){modal('Upload resume','Add a text-based PDF and give it a descriptive name.',`<form id="resumeForm">${field('Resume label','label','','e.g. AI/ML or SDE')}<div class="file-upload"><strong>Choose your PDF</strong><input type="file" name="file" accept="application/pdf,.pdf" required><small>PDF up to 8 MB</small></div><div class="modal-actions">${btn('Cancel','secondary','data-close')}<button type="submit" class="primary">Upload resume</button></div></form>`);$('#resumeForm').onsubmit=e=>{e.preventDefault();const data=new FormData(e.currentTarget);act(e.submitter,async()=>{await api('/api/resumes','POST',data);close();await refresh();notify('Resume uploaded and parsed.');});};bindClose();}
-function openImport(){modal('Import job listings','Use a CSV, XLSX or publicly readable Google Sheet.',`<div class="tabbar"><button class="tab active" id="fileTab">Upload file</button><button class="tab" id="sheetTab">Google Sheet</button></div><div id="importContent"></div><div class="status-note">Required headers: <b>Job URL</b> (or LINKS) and <b>Email</b>. Optional: Company, Job Title and Description. Duplicate URL/email pairs are skipped.</div>`);importTab('file');$('#fileTab').onclick=()=>importTab('file');$('#sheetTab').onclick=()=>importTab('sheet');}
-function importTab(mode){$('#fileTab').classList.toggle('active',mode==='file');$('#sheetTab').classList.toggle('active',mode==='sheet');$('#importContent').innerHTML=mode==='file'?`<form id="importForm"><div class="file-upload"><strong>Select your job spreadsheet</strong><input name="file" type="file" accept=".csv,.xlsx" required><small>CSV or XLSX, up to 500 rows</small></div><div class="modal-actions"><button class="primary" type="submit">Import samples</button></div></form>`:`<form id="importForm">${field('Google Sheets URL','url','','https://docs.google.com/spreadsheets/d/.../edit')}<p class="hint">Private sheets are not accessed directly. Export as CSV/XLSX instead; do not change sharing just to import.</p><div class="modal-actions"><button class="primary" type="submit">Import samples</button></div></form>`;$('#importForm').onsubmit=e=>{e.preventDefault();const data=mode==='file'?new FormData(e.currentTarget):formData(e.currentTarget);act(e.submitter,async()=>{const r=await api('/api/import/'+mode,'POST',data);close();await refresh();notify(`${r.added} jobs imported · ${r.duplicates} duplicates · ${r.skipped} invalid or missing email rows`);});};}
-function openAdd(){modal('Add a job','Enter the listing and the recruiter email address.',`<form id="addForm">${field('Job listing URL','url','','https://company.com/careers/role','url')}${field('Recruiter email','email','','careers@company.com','email')}<div class="form-grid">${field('Company','company','','Company name')}${field('Role','title','','Software Engineering Intern')}</div>${area('Job description (optional)','description','','Paste it now, or fetch it from the job listing later.',5)}<div class="modal-actions">${btn('Cancel','secondary','data-close')}<button type="submit" class="primary">Add application</button></div></form>`);$('#addForm').onsubmit=e=>{e.preventDefault();const data=formData(e.currentTarget);act(e.submitter,async()=>{const r=await api('/api/jobs','POST',data);close();await refresh();notify(r.added?'Job added.':'This job is already in your pipeline.');});};bindClose();}
-async function prepareAll(){const jobs=state.jobs.filter(j=>['new','ready'].includes(j.status));if(!jobs.length){notify('No new or ready applications.');return;}if(!state.profile.name||!state.resumes.length){notify('Set your profile name and upload a resume first.',true);return;}modal('Prepare applications',`Fetch descriptions and generate drafts for ${jobs.length} jobs. No emails are sent.`,`<div class="status-note">Existing drafts and skipped or sent jobs are preserved. Websites which block extraction will need manual descriptions.</div>${state.ai_configured?`<label class="check"><input type="checkbox" id="batchAI"> ${state.ai_provider==='semantic'?'Use local semantic resume matching (first use may take a minute)':state.ai_provider==='ollama'?`Use local AI (${esc(state.ai_model||'llama3.2')}) for each draft; slower than templates`:'Use cloud AI; send each selected resume, profile and job description to OpenAI'}</label>`:''}<div id="batchProgress"><p class="hint">Ready to prepare ${jobs.length} applications.</p></div><div class="modal-actions">${btn('Start preparing','primary','id="beginBatch"')}</div>`);$('#beginBatch').onclick=e=>act(e.currentTarget,async()=>{const progress=$('#batchProgress');const useAi=Boolean($('#batchAI')?.checked);if($('#batchAI'))$('#batchAI').disabled=true;let ok=0,failed=[];for(let i=0;i<jobs.length;i++){const j=jobs[i];progress.innerHTML=`<p>Preparing ${i+1} of ${jobs.length}: ${esc(displayTitle(j))}</p><div class="progress"><div style="width:${100*i/jobs.length}%"></div></div>`;try{if(!j.description)await api(`/api/jobs/${j.id}/fetch`,'POST');await api(`/api/jobs/${j.id}/draft`,'POST',{use_ai:useAi});ok++;}catch(e){failed.push(`${displayTitle(j)} (${j.email}): ${e.message}`);}}progress.innerHTML=`<div class="status-note">${ok} drafts prepared. ${failed.length} jobs need attention.</div>${failed.length?`<ul class="hint">${failed.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;await refresh();notify('Preparation finished. Review each draft individually.');});}
-function bindClose(){document.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);}
-function jobById(id){return state.jobs.find(j=>j.id===id);}
-async function openJob(id,tab){const j=jobById(id);if(!j)return;tab=tab||(j.status==='draft'?'draft':'details');modal(displayTitle(j),`${j.company||host(j.url)} · ${j.email}`,`<div class="tabbar"><button class="tab ${tab==='details'?'active':''}" id="detailTab">Job details</button><button class="tab ${tab==='draft'?'active':''}" id="draftTab">Email draft</button></div><div id="jobContent"></div>`);$('#detailTab').onclick=()=>openJob(id,'details');$('#draftTab').onclick=()=>openJob(id,'draft');if(tab==='draft')await renderDraft(j);else await renderJobDetails(j);}
-async function renderJobDetails(j){const locked=['sent','replied','sending','uncertain','skipped'].includes(j.status);$('#jobContent').innerHTML=`<div class="actions" style="margin-bottom:17px"><a class="secondary" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Open listing ↗</a><span class="badge ${esc(j.status)}">${statusName(j.status)}</span></div>${j.error?`<div class="status-note error">${esc(j.error)}</div>`:''}<form id="jobForm"><div class="form-grid">${field('Company','company',j.company)}${field('Job title','title',j.title)}</div>${area('Job description','description',j.description,'Fetch the listing or paste its description here.',10)}${locked?'':`<div class="actions">${btn('↓ Fetch description','secondary','id="fetchJob"')}<button class="secondary" type="submit">Save job details</button></div>`}</form><div id="matches"></div><div class="modal-actions">${['sent','replied'].includes(j.status)?btn(j.status==='sent'?'Mark replied':'Mark as sent','secondary','id="markStatus"'):j.status==='skipped'?btn('Restore job','secondary','id="markStatus"'):locked?'':btn('Skip job','secondary','id="markStatus"')}${!locked?btn('Create email draft →','primary','id="generateNext"'):''}</div>`;if(locked)document.querySelectorAll('#jobForm input,#jobForm textarea').forEach(x=>x.disabled=true);else{$('#jobForm').onsubmit=e=>{e.preventDefault();const data=formData(e.currentTarget);act(e.submitter,async()=>{if(j.status==='draft'&&!confirm('Changing details will discard the existing draft. Continue?'))return;await api(`/api/jobs/${j.id}`,'PUT',data);await refresh();await openJob(j.id,'details');notify('Job details saved.');});};$('#fetchJob').onclick=e=>act(e.currentTarget,async()=>{await api(`/api/jobs/${j.id}/fetch`,'POST');await refresh();await openJob(j.id,'details');notify('Description fetched. Review it before drafting.');});$('#generateNext').onclick=()=>openJob(j.id,'draft');}if($('#markStatus'))$('#markStatus').onclick=e=>act(e.currentTarget,async()=>{const status=j.status==='sent'?'replied':j.status==='replied'?'sent':j.status==='skipped'?(j.description?'ready':'new'):'skipped';await api(`/api/jobs/${j.id}/status`,'POST',{status});await refresh();await openJob(j.id,'details');notify('Status updated.');});if(j.description&&state.resumes.length){try{const rank=await api(`/api/jobs/${j.id}/match`);if($('#matches'))$('#matches').innerHTML=matchCards(rank);}catch(e){notify(e.message,true)}}}
-function matchCards(rank){return `<h3 style="margin:22px 0 5px">Resume compatibility</h3><p class="hint">Keyword overlap, not an ATS score or hiring prediction.</p>${rank.map(r=>`<div class="match"><div class="match-title"><span>${esc(r.label)} ${r===rank[0]?'· Best match':''}</span><span class="score">${r.score}%</span></div><div class="progress"><div style="width:${r.score}%"></div></div><div class="chips">${r.matched.map(s=>`<span class="chip">✓ ${esc(s)}</span>`).join('')}${r.missing.slice(0,8).map(s=>`<span class="chip miss">${esc(s)}</span>`).join('')}</div></div>`).join('')}`;}
-function resumeOptions(selected){return state.resumes.map(r=>`<option value="${r.id}" ${r.id===selected?'selected':''}>${esc(r.label)} — ${esc(r.filename)}</option>`).join('');}
-async function renderDraft(j){const locked=['sent','replied','sending','uncertain','skipped'].includes(j.status);let rank=[];if(j.description&&state.resumes.length){try{rank=await api(`/api/jobs/${j.id}/match`)}catch(e){notify(e.message,true)}}if(!$('#jobContent'))return;const ready=j.description&&state.resumes.length&&state.profile.name;const instructions=j.description.split('\n').filter(x=>/how to apply|subject line|with the subject|send your|include a|email your|attach your|application deadline|must include/i.test(x)).slice(0,6);$('#jobContent').innerHTML=`${!ready?`<div class="status-note warning">Before drafting, save the job description, add a resume and set your profile name.</div>`:''}${instructions.length?`<div class="status-note warning"><b>Application instructions to check</b><ul>${instructions.map(x=>`<li>${esc(x.slice(0,400))}</li>`).join('')}</ul></div>`:''}${!locked?`<form id="generateForm"><div class="field"><label for="resumeChoice">Resume to use</label><select id="resumeChoice" name="resume_id"><option value="">Auto-select best match${rank.length?' ('+esc(rank[0].label)+')':''}</option>${resumeOptions(j.resume_id)}</select></div>${state.ai_configured?`<label class="check"><input type="checkbox" name="use_ai"> ${state.ai_provider==='semantic'?'Use local semantic matching (MiniLM; first use may take a minute)':state.ai_provider==='ollama'?`Use local AI personalization (${esc(state.ai_model||'llama3.2')}; no API key)`:'Use cloud AI personalization (send selected resume text, profile and job description to OpenAI)'}</label>`:''}<button type="submit" class="primary" ${ready?'':'disabled'}>✦ ${j.status==='draft'?'Regenerate email':'Generate personalized email'}</button></form>`:''}${j.body?`<form id="draftForm" style="margin-top:22px"><div class="field"><label>To</label><input value="${esc(j.email)}" disabled></div>${field('Subject','subject',j.subject)}${area('Email message','body',j.body,'',12)}<div class="field"><label for="draftResume">Attachment</label><select id="draftResume" name="resume_id">${resumeOptions(j.resume_id)}</select></div><div class="status-note">Review all claims, the recipient, subject, application instructions and attachment before sending.</div>${!locked?`<div class="modal-actions"><button class="secondary" type="submit">Save edits</button>${btn('Review & send →','primary','id="sendReview"')}</div>`:`<div class="status-note">${statusName(j.status)}${j.sent_at?' · '+esc(j.sent_at)+' UTC':''}</div>`}</form>`:''}${rank.length?matchCards(rank):''}`;if(locked)document.querySelectorAll('#draftForm input,#draftForm textarea,#draftForm select').forEach(x=>x.disabled=true);if($('#generateForm'))$('#generateForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.currentTarget);act(e.submitter,async()=>{if(j.status==='draft'&&!confirm('Replace the current draft?'))return;await api(`/api/jobs/${j.id}/draft`,'POST',{resume_id:f.get('resume_id')?+f.get('resume_id'):null,use_ai:f.has('use_ai')});await refresh();await openJob(j.id,'draft');notify('Draft generated. Review before sending.');});};async function saveCurrent(){const d=formData($('#draftForm'));d.resume_id=+d.resume_id;await api(`/api/jobs/${j.id}/draft`,'PUT',d);await refresh();}if($('#draftForm')&&!locked){$('#draftForm').onsubmit=e=>{e.preventDefault();act(e.submitter,async()=>{await saveCurrent();notify('Draft edits saved.');await openJob(j.id,'draft');});};$('#sendReview').onclick=e=>act(e.currentTarget,async()=>{await saveCurrent();if(!state.gmail_connected){notify('Demo draft saved. Real sending is disabled on GitHub Pages.',true);return;}confirmSend(jobById(j.id));});}}
-function confirmSend(j){const r=state.resumes.find(x=>x.id===j.resume_id);modal('Confirm email delivery','This will send a real email from your connected Gmail account.',`<div class="status-note warning"><b>To:</b> ${esc(j.email)}<br><b>Subject:</b> ${esc(j.subject)}<br><b>Attachment:</b> ${esc(r?.filename||'Missing resume')}</div><pre style="white-space:pre-wrap;font:inherit;line-height:1.6;background:#f7f9f5;padding:14px;border-radius:8px;max-height:250px;overflow:auto">${esc(j.body)}</pre><label class="check"><input type="checkbox" id="confirmed"> I reviewed the email, recipient and attached resume, and consent to sending now.</label><div class="modal-actions">${btn('Back to draft','secondary','id="backDraft"')}${btn('Send email','primary','id="sendNow" disabled')}</div>`);$('#confirmed').onchange=e=>$('#sendNow').disabled=!e.target.checked;$('#backDraft').onclick=()=>openJob(j.id,'draft');$('#sendNow').onclick=e=>act(e.currentTarget,async()=>{try{await api(`/api/jobs/${j.id}/send`,'POST',{confirmed:true});close();await refresh();notify('Email sent successfully.');}catch(err){await refresh();await openJob(j.id,'draft');throw err;}});}
-document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>go(b.dataset.page));$('#closeModal').onclick=close;$('#topConnect').onclick=connectGmail;
+function notify(message, error = false) {
+  const t = $("#toast");
+  t.textContent = message;
+  t.className = "show" + (error ? " error" : "");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => (t.className = ""), 6500);
+}
+async function refresh() {
+  state = await api("/api/state");
+  $("#accountName").textContent = state.profile.name || "Your workspace";
+  $("#avatar").textContent = (state.profile.name || "Give Job")
+    .split(/\s+/)
+    .map((x) => x[0])
+    .slice(0, 2)
+    .join("")
+    .toUpperCase();
+  $("#gmailStatus").textContent = state.gmail_connected
+    ? "Gmail connected"
+    : "Signed in with Google";
+  $("#topConnect").textContent = state.gmail_connected
+    ? "✓ Gmail connected"
+    : "Gmail (local only)";
+  render();
+}
+function heading(title, desc, actions = "") {
+  return `<div class="heading"><div><h1>${title}</h1><p>${desc}</p></div><div class="actions">${actions}</div></div>`;
+}
+function field(label, name, value = "", placeholder = "", type = "text") {
+  return `<div class="field"><label for="${name}">${label}</label><input id="${name}" name="${name}" type="${type}" value="${esc(value)}" placeholder="${esc(placeholder)}"></div>`;
+}
+function area(label, name, value = "", placeholder = "", rows = 5) {
+  return `<div class="field"><label for="${name}">${label}</label><textarea id="${name}" name="${name}" rows="${rows}" placeholder="${esc(placeholder)}">${esc(value)}</textarea></div>`;
+}
+function btn(label, cls = "primary", attrs = "") {
+  return `<button type="button" class="${cls}" ${attrs}>${label}</button>`;
+}
+function formData(form) {
+  return Object.fromEntries(new FormData(form));
+}
+function modal(title, sub, content) {
+  $("#modalTitle").textContent = title;
+  $("#modalSubtitle").textContent = sub;
+  $("#modalContent").innerHTML = `<div class="modal-body">${content}</div>`;
+  if (!$("#modal").open) $("#modal").showModal();
+}
+function close() {
+  if ($("#modal").open) $("#modal").close();
+}
+function go(next) {
+  page = next;
+  document
+    .querySelectorAll(".nav")
+    .forEach((b) => b.classList.toggle("active", b.dataset.page === page));
+  $("#breadcrumb").textContent = {
+    jobs: "Applications",
+    resumes: "Resumes",
+    settings: "Settings",
+  }[page];
+  render();
+}
+async function act(button, fn) {
+  if (button.disabled) return;
+  const old = button.textContent;
+  button.disabled = true;
+  button.textContent = "Working…";
+  try {
+    await fn();
+  } catch (e) {
+    notify(e.message, true);
+  } finally {
+    button.disabled = false;
+    button.textContent = old;
+  }
+}
+function stats() {
+  let j = state.jobs;
+  return [
+    ["Applications", j.length, "▤", "Total job listings"],
+    [
+      "Awaiting review",
+      j.filter((x) => ["new", "ready"].includes(x.status)).length,
+      "◷",
+      "Descriptions & matching",
+    ],
+    [
+      "Drafts ready",
+      j.filter((x) => x.status === "draft").length,
+      "✎",
+      "Ready for your review",
+    ],
+    [
+      "Sent",
+      j.filter((x) => ["sent", "replied"].includes(x.status)).length,
+      "↗",
+      `${j.filter((x) => x.status === "replied").length} replies recorded`,
+    ],
+  ]
+    .map(
+      ([label, n, ico, sub]) =>
+        `<div class="stat"><div class="stat-top">${label}<span class="metric-icon">${ico}</span></div><strong>${n}</strong><small>${sub}</small></div>`,
+    )
+    .join("");
+}
+function displayTitle(j) {
+  return j.title || "Untitled job";
+}
+function host(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+function renderRows() {
+  const rows = state.jobs.filter(
+    (j) =>
+      (filter === "all" || j.status === filter) &&
+      `${j.title} ${j.company} ${j.email} ${j.url}`
+        .toLowerCase()
+        .includes(search.toLowerCase()),
+  );
+  $("#jobTable").innerHTML = rows.length
+    ? `<div class="table-scroll"><table><thead><tr><th>Role / company</th><th>Recipient</th><th>Status</th><th>Match</th><th></th></tr></thead><tbody>${rows.map((j) => `<tr><td><span class="job-title" title="${esc(displayTitle(j))}">${esc(displayTitle(j))}</span><span class="job-sub">${esc(j.company || host(j.url))}</span></td><td><span class="job-sub" title="${esc(j.email)}">${esc(j.email)}</span></td><td><span class="badge ${esc(j.status)}">${icons[j.status] || ""} ${statusName(j.status)}</span></td><td>${j.match_score == null ? "—" : `<span class="score">${j.match_score}%</span>`}</td><td>${btn("Open →", "subtle", `data-job="${j.id}"`)}</td></tr>`).join("")}</tbody></table></div><div class="table-footer">Showing ${rows.length} of ${state.jobs.length} applications</div>`
+    : `<div class="empty"><div class="empty-icon">${state.jobs.length ? "⌕" : "▤"}</div><h3>${state.jobs.length ? "No matching applications" : "Start your job search"}</h3><p>${state.jobs.length ? "Try another status or search term." : "Import fictional samples or add a job manually to explore the workflow."}</p>${state.jobs.length ? "" : btn("+ Import samples", "primary", 'id="emptyImport"')}</div>`;
+  document
+    .querySelectorAll("[data-job]")
+    .forEach((b) => (b.onclick = () => openJob(+b.dataset.job)));
+  if ($("#emptyImport")) $("#emptyImport").onclick = demoImport;
+}
+function renderJobs() {
+  $("#mainContent").innerHTML =
+    heading(
+      "Applications",
+      "Organize opportunities, tailor your outreach, and track every application.",
+      `${btn("↓ Export", "secondary", 'id="exportBtn"')}${btn("✦ Prepare all", "secondary", 'id="prepareBtn"')}${btn("+ Add job", "secondary", 'id="addBtn"')}${btn("↑ Import samples", "primary", 'id="importBtn"')}`,
+    ) +
+    `<div class="stats">${stats()}</div><div class="panel"><div class="panel-head"><div><h2>Job pipeline</h2><p>From job listing to a personalized application.</p></div></div><div class="toolbar"><input class="search" id="search" placeholder="⌕  Search jobs or companies" value="${esc(search)}" aria-label="Search jobs"><select id="filter" aria-label="Filter status"><option value="all">All statuses</option>${Object.keys(
+      icons,
+    )
+      .map(
+        (s) =>
+          `<option value="${s}" ${filter === s ? "selected" : ""}>${statusName(s)}</option>`,
+      )
+      .join(
+        "",
+      )}</select></div><div id="jobTable"></div></div>${!state.resumes.length || !state.profile.name ? `<div class="setup-tip"><span class="metric-icon">✦</span><div><b>Complete your application profile</b><p>Add a name, introduction and PDF resumes to generate your first personalized draft.</p></div>${btn("Get started →", "secondary", 'id="setupBtn"')}</div>` : ""}`;
+  $("#search").oninput = (e) => {
+    search = e.target.value;
+    renderRows();
+  };
+  $("#filter").onchange = (e) => {
+    filter = e.target.value;
+    renderRows();
+  };
+  $("#importBtn").onclick = demoImport;
+  $("#prepareBtn").onclick = prepareAll;
+  $("#addBtn").onclick = openAdd;
+  $("#exportBtn").onclick = demoExport;
+  if ($("#setupBtn"))
+    $("#setupBtn").onclick = () =>
+      go(state.profile.name ? "resumes" : "settings");
+  renderRows();
+}
+function renderResumes() {
+  $("#mainContent").innerHTML =
+    heading(
+      "Resume library",
+      "Keep tailored resume versions on hand. These are fictional sample resumes; upload real PDFs in the local app.",
+      btn("+ Upload resume", "primary", 'id="uploadResume"'),
+    ) +
+    (state.resumes.length
+      ? `<div class="resume-grid">${state.resumes.map((r) => `<div class="resume-card"><div class="empty-icon" style="margin:0 0 16px;width:45px;height:45px;font-size:22px">▧</div><h3>${esc(r.label)}</h3><p>${esc(r.filename)}<br>${r.text_length.toLocaleString()} characters extracted</p><div class="actions">${btn("Remove", "danger", `data-remove="${r.id}"`)}</div></div>`).join("")}</div>`
+      : `<div class="panel empty"><div class="empty-icon">▧</div><h3>Add your first resume</h3><p>Upload different versions, such as AI/ML and Software Engineering, to match each role.</p>${btn("+ Upload resume", "primary", 'id="emptyResume"')}</div>`);
+  $("#uploadResume").onclick = uploadResume;
+  if ($("#emptyResume")) $("#emptyResume").onclick = uploadResume;
+  document.querySelectorAll("[data-remove]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        if (confirm("Remove this local resume file?"))
+          act(b, async () => {
+            await api(`/api/resumes/${b.dataset.remove}`, "DELETE");
+            await refresh();
+            notify("Resume removed.");
+          });
+      }),
+  );
+}
+function renderSettings() {
+  const p = state.profile;
+  $("#mainContent").innerHTML =
+    heading(
+      "Settings",
+      "Manage your profile and integrations for this local workspace.",
+    ) +
+    `<div class="settings-grid"><section class="setting-card"><h2>Application profile</h2><p>Your introduction and links are used when writing drafts.</p><form id="profileForm">${field("Full name", "name", p.name, "e.g. Sam Taylor")}${area("Professional introduction", "intro", p.intro, "Your degree, experience and what you are looking for.", 5)}${field("GitHub URL", "github", p.github, "https://github.com/username")}${field("Portfolio URL", "portfolio", p.portfolio, "https://yourportfolio.dev")}${field("LinkedIn URL", "linkedin", p.linkedin, "https://linkedin.com/in/username", "url")}${field("Best project URL", "best_project", p.best_project, "https://github.com/username/project", "url")}<button class="primary" type="submit">Save profile</button></form></section><div><section class="setting-card"><h2>Gmail integration</h2><p>${state.gmail_connected ? "Connected on this computer. Disconnect removes saved Gmail authorization." : state.gmail_configured ? "OAuth credentials are configured. Connect your Gmail account to send reviewed drafts." : "Real Gmail delivery is available only when running the local app. This hosted demo cannot connect to Gmail."}</p>${state.gmail_connected ? btn("Disconnect Gmail", "secondary", 'id="disconnect"') : btn("Gmail (local only)", "primary", 'id="connect"')}<div class="status-note">Send-only permission. No inbox access. Reply status is recorded manually.</div></section><section class="setting-card"><h2>AI personalization</h2><p>${state.ai_provider === "semantic" ? (state.ai_configured ? "Local semantic matching (MiniLM). No API key or Ollama required." : "This demo uses simple keyword matching. The local app supports offline MiniLM.") : state.ai_provider === "ollama" ? `Local Ollama model: <b>${esc(state.ai_model || "llama3.2")}</b>. No API key is needed. Start Ollama before generating.` : state.ai_configured ? "An OpenAI key is configured. You may opt in per draft." : "Set AI_PROVIDER=ollama for local generation, or configure your own OpenAI key."}</p><div class="status-note">${state.ai_provider === "semantic" ? "Ranks existing resume facts locally. First use loads the model and may take a minute; later matches are much faster. Templates remain available." : state.ai_provider === "ollama" ? "Model inference runs on this computer. Resume text stays local. The template mode remains available even if Ollama is offline." : "Cloud AI mode sends the selected resume text, profile and job description to OpenAI only when explicitly selected."}</div></section></div></div>${templateSettings()}`;
+  $("#profileForm").onsubmit = (e) => {
+    e.preventDefault();
+    act(e.submitter, async () => {
+      await api("/api/profile", "PUT", formData(e.currentTarget));
+      await refresh();
+      notify("Profile saved.");
+    });
+  };
+  bindTemplateSettings();
+  if ($("#connect")) $("#connect").onclick = connectGmail;
+  if ($("#disconnect"))
+    $("#disconnect").onclick = (e) =>
+      act(e.currentTarget, async () => {
+        await api("/api/gmail/disconnect", "POST");
+        await refresh();
+        notify("Signed in with Google.");
+      });
+}
+function templateSettings() {
+  return `<section class="setting-card template-settings"><h2>Templates</h2><p>Reusable email messages. Variables: <code>{{name}}</code>, <code>{{intro}}</code>, <code>{{role}}</code>, <code>{{company}}</code>, <code>{{github}}</code>, <code>{{linkedin}}</code>, <code>{{portfolio}}</code>, <code>{{best_project}}</code>, <code>{{resume_highlights}}</code>, <code>{{matched_skills}}</code>, <code>{{job_description}}</code>, and <code>{{custom_1}}</code> through <code>{{custom_3}}</code>.</p><div class="template-list">${(state.templates || []).map((t) => `<div class="template-row"><strong>${esc(t.name)}</strong><div class="actions">${btn("Edit", "secondary", `data-edit-template="${esc(t.name)}"`)}${btn("Delete", "danger", `data-delete-template="${esc(t.name)}"`)}</div></div>`).join("") || '<p class="hint">No saved templates. Default draft remains available.</p>'}</div>${btn("+ Add template", "primary", 'id="addTemplate"')}</section>`;
+}
+function bindTemplateSettings() {
+  $("#addTemplate").onclick = () => editTemplate();
+  document
+    .querySelectorAll("[data-edit-template]")
+    .forEach(
+      (b) =>
+        (b.onclick = () =>
+          editTemplate(
+            (state.templates || []).find(
+              (t) => t.name === b.dataset.editTemplate,
+            ),
+          )),
+    );
+  document.querySelectorAll("[data-delete-template]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        if (confirm(`Delete template "${b.dataset.deleteTemplate}"?`))
+          act(b, async () => {
+            await api(
+              "/api/templates/" + encodeURIComponent(b.dataset.deleteTemplate),
+              "DELETE",
+            );
+            await refresh();
+            notify("Template deleted.");
+          });
+      }),
+  );
+}
+function editTemplate(t) {
+  modal(
+    t ? "Edit template" : "Add template",
+    "Fill placeholders from job, profile and selected resume.",
+    `<form id="templateForm">${field("Template name", "templateName", t?.name || "", "e.g. Short introduction")}${area("Email message", "templateBody", t?.body || "Hello {{company}} team,\n\n{{intro}}\n\nI am applying for {{role}}.\n{{resume_highlights}}\n\nMy resume is attached.\n\nBest regards,\n{{name}}", "", 10)}<p class="hint">Only simple {{variable}} placeholders are supported. Missing links or custom values become blank.</p><div class="form-grid">${[1, 2, 3].map((i) => field("Custom " + i, "custom_" + i, t?.custom_fields?.["custom_" + i] || "")).join("")}</div><div class="modal-actions">${btn("Cancel", "secondary", "data-close")}<button type="submit" class="primary">Save template</button></div></form>`,
+  );
+  bindClose();
+  $("#templateForm").onsubmit = (e) => {
+    e.preventDefault();
+    const d = formData(e.currentTarget);
+    act(e.submitter, async () => {
+      if (
+        (state.templates || []).some(
+          (x) => x.name === d.templateName.trim() && x.name !== t?.name,
+        )
+      )
+        throw Error(
+          "Template name already exists. Edit the existing template.",
+        );
+      await api(
+        t ? "/api/templates/" + encodeURIComponent(t.name) : "/api/templates",
+        t ? "PUT" : "POST",
+        {
+          name: d.templateName,
+          body: d.templateBody,
+          custom_fields: Object.fromEntries(
+            [1, 2, 3].map((i) => ["custom_" + i, d["custom_" + i]]),
+          ),
+        },
+      );
+      close();
+      await refresh();
+      notify("Template saved.");
+    });
+  };
+}
+function render() {
+  if (page === "jobs") renderJobs();
+  else if (page === "resumes") renderResumes();
+  else renderSettings();
+}
+function connectGmail(){notify('Gmail OAuth and real email delivery require the local app. No email can be sent here.',true);}function uploadResume() {
+  modal(
+    "Upload resume",
+    "Add a text-based PDF and give it a descriptive name.",
+    `<form id="resumeForm">${field("Resume label", "label", "", "e.g. AI/ML or SDE")}<div class="file-upload"><strong>Choose your PDF</strong><input type="file" name="file" accept="application/pdf,.pdf" required><small>PDF up to 8 MB</small></div><div class="modal-actions">${btn("Cancel", "secondary", "data-close")}<button type="submit" class="primary">Upload resume</button></div></form>`,
+  );
+  $("#resumeForm").onsubmit = (e) => {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    act(e.submitter, async () => {
+      await api("/api/resumes", "POST", data);
+      close();
+      await refresh();
+      notify("Resume uploaded and parsed.");
+    });
+  };
+  bindClose();
+}
+function openImport() {
+  modal(
+    "Import job listings",
+    "Use a CSV, XLSX or publicly readable Google Sheet.",
+    `<div class="tabbar"><button class="tab active" id="fileTab">Upload file</button><button class="tab" id="sheetTab">Google Sheet</button></div><div id="importContent"></div><div class="status-note">Required headers: <b>Job URL</b> (or LINKS) and <b>Email</b>. Optional: Company, Job Title and Description. Duplicate URL/email pairs are skipped.</div>`,
+  );
+  importTab("file");
+  $("#fileTab").onclick = () => importTab("file");
+  $("#sheetTab").onclick = () => importTab("sheet");
+}
+function importTab(mode) {
+  $("#fileTab").classList.toggle("active", mode === "file");
+  $("#sheetTab").classList.toggle("active", mode === "sheet");
+  $("#importContent").innerHTML =
+    mode === "file"
+      ? `<form id="importForm"><div class="file-upload"><strong>Select your job spreadsheet</strong><input name="file" type="file" accept=".csv,.xlsx" required><small>CSV or XLSX, up to 500 rows</small></div><div class="modal-actions"><button class="primary" type="submit">Import samples</button></div></form>`
+      : `<form id="importForm">${field("Google Sheets URL", "url", "", "https://docs.google.com/spreadsheets/d/.../edit")}<p class="hint">Private sheets are not accessed directly. Export as CSV/XLSX instead; do not change sharing just to import.</p><div class="modal-actions"><button class="primary" type="submit">Import samples</button></div></form>`;
+  $("#importForm").onsubmit = (e) => {
+    e.preventDefault();
+    const data =
+      mode === "file"
+        ? new FormData(e.currentTarget)
+        : formData(e.currentTarget);
+    act(e.submitter, async () => {
+      const r = await api("/api/import/" + mode, "POST", data);
+      close();
+      await refresh();
+      notify(
+        `${r.added} jobs imported · ${r.duplicates} duplicates · ${r.skipped} invalid or missing email rows · ${r.fetched} descriptions fetched · ${r.fetch_failed} need manual review`,
+      );
+    });
+  };
+}
+function openAdd() {
+  modal(
+    "Add a job",
+    "Enter the listing and the recruiter email address.",
+    `<form id="addForm">${field("Job listing URL", "url", "", "https://company.com/careers/role", "url")}${field("Recruiter email", "email", "", "careers@company.com", "email")}<div class="form-grid">${field("Company", "company", "", "Company name")}${field("Role", "title", "", "Software Engineering Intern")}</div>${area("Job description (optional)", "description", "", "Paste it now, or fetch it automatically from the listing.", 5)}<div class="modal-actions">${btn("Cancel", "secondary", "data-close")}<button type="submit" class="primary">Add application</button></div></form>`,
+  );
+  $("#addForm").onsubmit = (e) => {
+    e.preventDefault();
+    const data = formData(e.currentTarget);
+    act(e.submitter, async () => {
+      const r = await api("/api/jobs", "POST", data);
+      close();
+      await refresh();
+      notify(
+        r.added
+          ? r.fetch_failed
+            ? "Job added. Description needs manual entry."
+            : "Job added. Description ready."
+          : "This job is already in your pipeline.",
+      );
+    });
+  };
+  bindClose();
+}
+function bindClose() {
+  document.querySelectorAll("[data-close]").forEach((b) => (b.onclick = close));
+}
+function jobById(id) {
+  return state.jobs.find((j) => j.id === id);
+}
+async function openJob(id, tab) {
+  const j = jobById(id);
+  if (!j) return;
+  tab = tab || (j.status === "draft" ? "draft" : "details");
+  modal(
+    displayTitle(j),
+    `${j.company || host(j.url)} · ${j.email}`,
+    `<div class="tabbar"><button class="tab ${tab === "details" ? "active" : ""}" id="detailTab">Job details</button><button class="tab ${tab === "draft" ? "active" : ""}" id="draftTab">Email draft</button></div><div id="jobContent"></div>`,
+  );
+  $("#detailTab").onclick = () => openJob(id, "details");
+  $("#draftTab").onclick = () => openJob(id, "draft");
+  if (tab === "draft") await renderDraft(j);
+  else {
+    clearTimeout(researchTimer);
+    await renderJobDetails(j);
+  }
+}
+async function renderJobDetails(j) {
+  const locked = [
+    "sent",
+    "replied",
+    "sending",
+    "uncertain",
+    "skipped",
+  ].includes(j.status);
+  $("#jobContent").innerHTML =
+    `<div class="actions" style="margin-bottom:17px"><a class="secondary" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Open listing ↗</a><span class="badge ${esc(j.status)}">${statusName(j.status)}</span></div>${j.error ? `<div class="status-note error">${esc(j.error)}</div>` : ""}<form id="jobForm"><div class="form-grid">${field("Company", "company", j.company)}${field("Job title", "title", j.title)}</div>${area("Job description", "description", j.description, "Fetch the listing or paste its description here.", 10)}${locked ? "" : `<div class="actions">${btn("↓ Fetch description", "secondary", 'id="fetchJob"')}<button class="secondary" type="submit">Save job details</button></div>`}</form><div id="matches"></div><div class="modal-actions">${["sent", "replied"].includes(j.status) ? btn(j.status === "sent" ? "Mark replied" : "Mark as sent", "secondary", 'id="markStatus"') : j.status === "skipped" ? btn("Restore job", "secondary", 'id="markStatus"') : locked ? "" : btn("Skip job", "secondary", 'id="markStatus"')}${!locked ? btn("Create email draft →", "primary", 'id="generateNext"') : ""}</div>`;
+  if (locked)
+    document
+      .querySelectorAll("#jobForm input,#jobForm textarea")
+      .forEach((x) => (x.disabled = true));
+  else {
+    $("#jobForm").onsubmit = (e) => {
+      e.preventDefault();
+      const data = formData(e.currentTarget);
+      act(e.submitter, async () => {
+        if (
+          j.status === "draft" &&
+          !confirm(
+            "Changing details will discard the existing draft. Continue?",
+          )
+        )
+          return;
+        await api(`/api/jobs/${j.id}`, "PUT", data);
+        await refresh();
+        await openJob(j.id, "details");
+        notify("Job details saved.");
+      });
+    };
+    $("#fetchJob").onclick = (e) =>
+      act(e.currentTarget, async () => {
+        await api(`/api/jobs/${j.id}/fetch`, "POST");
+        await refresh();
+        await openJob(j.id, "details");
+        notify("Description fetched. Review it before drafting.");
+      });
+    $("#generateNext").onclick = () => openJob(j.id, "draft");
+  }
+  if ($("#markStatus"))
+    $("#markStatus").onclick = (e) =>
+      act(e.currentTarget, async () => {
+        const status =
+          j.status === "sent"
+            ? "replied"
+            : j.status === "replied"
+              ? "sent"
+              : j.status === "skipped"
+                ? j.description
+                  ? "ready"
+                  : "new"
+                : "skipped";
+        await api(`/api/jobs/${j.id}/status`, "POST", { status });
+        await refresh();
+        await openJob(j.id, "details");
+        notify("Status updated.");
+      });
+  if (j.description && state.resumes.length) {
+    try {
+      const rank = await api(`/api/jobs/${j.id}/match`);
+      if ($("#matches")) $("#matches").innerHTML = matchCards(rank);
+    } catch (e) {
+      notify(e.message, true);
+    }
+  }
+}
+function matchCards(rank) {
+  return `<h3 style="margin:22px 0 5px">Resume compatibility</h3><p class="hint">Keyword overlap, not an ATS score or hiring prediction. Add only experience you can verify.</p>${rank
+    .map(
+      (r) =>
+        `<div class="match"><div class="match-title"><span>${esc(r.label)} ${r === rank[0] ? "· Best match" : ""}</span><span class="score">${r.score}%</span></div><div class="progress"><div style="width:${r.score}%"></div></div><div class="chips">${r.matched.map((s) => `<span class="chip">✓ ${esc(s)}</span>`).join("")}${r.missing
+          .slice(0, 8)
+          .map((s) => `<span class="chip miss">${esc(s)}</span>`)
+          .join(
+            "",
+          )}</div>${r.improvement_points?.length ? `<ul class="hint improvement-points">${r.improvement_points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`,
+    )
+    .join("")}`;
+}
+function confirmSend(j) {
+  const r = state.resumes.find((x) => x.id === j.resume_id);
+  modal(
+    "Confirm email delivery",
+    "This will send a real email from your connected Gmail account.",
+    `<div class="status-note warning"><b>To:</b> ${esc(j.email)}<br><b>Subject:</b> ${esc(j.subject)}<br><b>Attachment:</b> ${esc(r?.filename || "Missing resume")}</div><pre style="white-space:pre-wrap;font:inherit;line-height:1.6;background:#f7f9f5;padding:14px;border-radius:8px;max-height:250px;overflow:auto">${esc(j.body)}</pre><label class="check"><input type="checkbox" id="confirmed"> I reviewed the email, recipient and attached resume, and consent to sending now.</label><div class="modal-actions">${btn("Back to draft", "secondary", 'id="backDraft"')}${btn("Send email", "primary", 'id="sendNow" disabled')}</div>`,
+  );
+  $("#confirmed").onchange = (e) =>
+    ($("#sendNow").disabled = !e.target.checked);
+  $("#backDraft").onclick = () => openJob(j.id, "draft");
+  $("#sendNow").onclick = (e) =>
+    act(e.currentTarget, async () => {
+      try {
+        await api(`/api/jobs/${j.id}/send`, "POST", { confirmed: true });
+        close();
+        await refresh();
+        notify("Email sent successfully.");
+      } catch (err) {
+        await refresh();
+        await openJob(j.id, "draft");
+        throw err;
+      }
+    });
+}
+function resumeOptions(selected) {
+  const id = selected || state.resumes[0]?.id;
+  return state.resumes
+    .map(
+      (r) =>
+        `<option value="${r.id}" ${r.id === id ? "selected" : ""}>${esc(r.label)} — ${esc(r.filename)}</option>`,
+    )
+    .join("");
+}
+async function prepareAll() {
+  const jobs = state.jobs.filter((j) => ["new", "ready"].includes(j.status));
+  if (!jobs.length) {
+    notify("No new or ready applications.");
+    return;
+  }
+  if (
+    !state.profile.name ||
+    !state.resumes.length ||
+    !(state.templates || []).length
+  ) {
+    notify("Add profile, resume and template first.", true);
+    return;
+  }
+  const templateName = state.templates[0].name;
+  modal(
+    "Prepare applications",
+    `Generate drafts for ${jobs.length} jobs.`,
+    `<div id="batchProgress"></div><div class="modal-actions">${btn("Start preparing", "primary", 'id="beginBatch"')}</div>`,
+  );
+  $("#beginBatch").onclick = (e) =>
+    act(e.currentTarget, async () => {
+      const progress = $("#batchProgress");
+      let ok = 0,
+        failed = [];
+      for (let i = 0; i < jobs.length; i++) {
+        const j = jobs[i];
+        progress.innerHTML = `<p>Preparing ${i + 1} of ${jobs.length}</p><div class="progress"><div style="width:${(100 * i) / jobs.length}%"></div></div>`;
+        try {
+          if (!j.description) await api(`/api/jobs/${j.id}/fetch`, "POST");
+          await api(`/api/jobs/${j.id}/draft`, "POST", {
+            use_ai: true,
+            template_name: templateName,
+            template_fields: {},
+          });
+          ok++;
+        } catch (e) {
+          failed.push(`${displayTitle(j)}: ${e.message}`);
+        }
+      }
+      progress.innerHTML = `<div class="status-note">${ok} drafts prepared. ${failed.length} need attention.</div>${failed.length ? `<ul>${failed.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}`;
+      await refresh();
+    });
+}
+
+let researchTimer;
+let researchJobId;
+function researchMarkup(r) {
+  const points = r.points || [];
+  return (
+    "<h3>Alignment notes</h3>" +
+    (points.length
+      ? "<ul>" + points.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ul>"
+      : r.pending
+        ? '<p role="status">Preparing company and role alignment notes…</p>'
+        : "<p>" +
+          esc(r.error || "No concrete company or role details found.") +
+          "</p>") +
+    (r.needs_url && !r.pending
+      ? field(
+          "Company website",
+          "research_url",
+          r.company_url || "",
+          "",
+          "url",
+        ) + btn("Fetch company", "secondary", 'id="retryCompany"')
+      : "")
+  );
+}
+async function renderDraft(j) {
+  clearTimeout(researchTimer);
+  researchJobId = j.id;
+  const rank =
+    j.description && state.resumes.length
+      ? await api("/api/jobs/" + j.id + "/match")
+      : [];
+  const locked = [
+    "sent",
+    "replied",
+    "sending",
+    "uncertain",
+    "skipped",
+  ].includes(j.status);
+  const resume = j.resume_id || rank[0]?.id || state.resumes[0]?.id;
+  const templates = state.templates || [];
+  if (!$("#jobContent")) return;
+  $("#jobContent").innerHTML =
+    '<div class="outreach-workspace"><div class="outreach-editor">' +
+    (!locked
+      ? '<form id="generateForm"><div class="field"><label for="resumeChoice">Resume</label><select id="resumeChoice" name="resume_id">' +
+        resumeOptions(resume) +
+        '</select></div><div class="field"><label for="templateChoice">Template</label><select id="templateChoice" name="template_name">' +
+        templates
+          .map(
+            (t) =>
+              '<option value="' +
+              esc(t.name) +
+              '">' +
+              esc(t.name) +
+              "</option>",
+          )
+          .join("") +
+        '</select></div><button class="primary" type="submit">Fill template</button><p id="draftError" role="alert"></p></form>'
+      : "") +
+    (j.body
+      ? '<form id="draftForm">' +
+        field("Subject", "subject", j.subject) +
+        area("Email message", "body", j.body, "", 20) +
+        '<div class="field"><label for="draftResume">Attachment</label><select id="draftResume" name="resume_id">' +
+        resumeOptions(resume) +
+        "</select></div>" +
+        (!locked
+          ? '<div class="modal-actions"><button class="secondary">Save edits</button>' +
+            btn("Review & send →", "primary", 'id="sendReview"') +
+            "</div>"
+          : "") +
+        "</form>"
+      : "") +
+    '</div><aside id="companyNotes" class="research-panel" aria-live="polite"><h3>Alignment notes</h3><p>Preparing company and role alignment notes…</p></aside></div>';
+  if (locked)
+    document
+      .querySelectorAll(
+        "#draftForm input,#draftForm textarea,#draftForm select",
+      )
+      .forEach((n) => (n.disabled = true));
+  async function poll() {
+    if (!$("#companyNotes") || researchJobId !== j.id) return;
+    try {
+      const r = await api("/api/jobs/" + j.id + "/company-research");
+      if (!$("#companyNotes") || researchJobId !== j.id) return;
+      $("#companyNotes").innerHTML = researchMarkup(r);
+      if ($("#retryCompany"))
+        $("#retryCompany").onclick = (e) =>
+          act(e.currentTarget, async () => {
+            const url = $("#research_url").value;
+            await api("/api/jobs/" + j.id + "/research-url", "PUT", { url });
+            await api("/api/jobs/" + j.id + "/company-research", "POST", {});
+            await poll();
+          });
+      if (r.pending) researchTimer = setTimeout(poll, 2000);
+    } catch (e) {
+      if ($("#companyNotes")) $("#companyNotes").textContent = e.message;
+    }
+  }
+  api("/api/jobs/" + j.id + "/company-research", "POST", {})
+    .then(poll)
+    .catch((e) => {
+      if ($("#companyNotes")) $("#companyNotes").textContent = e.message;
+    });
+  if ($("#generateForm"))
+    $("#generateForm").onsubmit = (e) => {
+      e.preventDefault();
+      const f = new FormData(e.currentTarget);
+      act(e.submitter, async () => {
+        if (!templates.length || !resume)
+          throw Error("Add a template and resume first.");
+        try {
+          await api("/api/jobs/" + j.id + "/draft", "POST", {
+            template_name: f.get("template_name"),
+            resume_id: +f.get("resume_id"),
+            template_fields: {},
+          });
+          await refresh();
+          await openJob(j.id, "draft");
+        } catch (err) {
+          $("#draftError").textContent = err.message;
+        }
+      });
+    };
+  async function save() {
+    const d = formData($("#draftForm"));
+    d.resume_id = +d.resume_id;
+    await api("/api/jobs/" + j.id + "/draft", "PUT", d);
+    Object.assign(j, d);
+  }
+  if ($("#draftForm") && !locked) {
+    $("#draftForm").onsubmit = (e) => {
+      e.preventDefault();
+      act(e.submitter, async () => {
+        await save();
+        notify("Draft saved.");
+      });
+    };
+    $("#sendReview").onclick = (e) =>
+      act(e.currentTarget, async () => {
+        await save();
+        if (!state.gmail_connected)
+          throw Error("Gmail (local only) before sending.");
+        confirmSend(j);
+      });
+  }
+}
+
+function initializeApp() {
+  document
+    .querySelectorAll(".nav")
+    .forEach((b) => (b.onclick = () => go(b.dataset.page)));
+  $("#closeModal").onclick = close;
+  $("#topConnect").onclick = connectGmail;
+
+}
+initializeApp();
 
 /* Public Pages client: obtains basic Google identity only. No Gmail scopes or secrets.
  * This is a browser UI session, not a production authorization boundary.
@@ -142,4 +1807,6 @@ document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>go(b.dataset.page));$
  };
  if(!window.GIVE_JOB_GOOGLE_CLIENT_ID){login.disabled=true;message.textContent='Google OAuth configuration is pending.';}
 })();
-</script></body></html>
+</script>
+  </body>
+</html>

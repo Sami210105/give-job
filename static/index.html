@@ -1,5 +1,63 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Give Job — Job outreach workspace</title><link rel="stylesheet" href="/static/style.css"></head>
-<body><div class="shell"><aside class="sidebar"><div class="brand"><span class="brand-mark">↗</span><div>Give Job<small>JOB OUTREACH</small></div></div><nav><button class="nav active" data-page="jobs"><span>▤</span> Applications</button><button class="nav" data-page="resumes"><span>▧</span> Resumes</button><button class="nav" data-page="settings"><span>⚙</span> Settings</button></nav><div class="side-bottom"><div class="local"><span class="online"></span> Local workspace</div><div class="account"><div class="avatar" id="avatar">GJ</div><div><strong id="accountName">Your workspace</strong><small id="gmailStatus">Gmail disconnected</small></div></div></div></aside>
-<main><header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="breadcrumb">Applications</b></div><button class="secondary connect" id="topConnect">Connect Gmail</button></header><section id="mainContent"></section></main></div>
-<dialog id="modal"><div class="modal-head"><div><h2 id="modalTitle"></h2><p id="modalSubtitle"></p></div><button class="icon-btn" id="closeModal" aria-label="Close dialog">×</button></div><div id="modalContent"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script src="/static/app.js" defer></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Give Job — Job outreach workspace</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">↗</span>
+          <div>Give Job<small>JOB OUTREACH</small></div>
+        </div>
+        <nav>
+          <button class="nav active" data-page="jobs">
+            <span>▤</span> Applications</button
+          ><button class="nav" data-page="resumes">
+            <span>▧</span> Resumes</button
+          ><button class="nav" data-page="settings">
+            <span>⚙</span> Settings
+          </button>
+        </nav>
+        <div class="side-bottom">
+          <div class="local"><span class="online"></span> Local workspace</div>
+          <div class="account">
+            <div class="avatar" id="avatar">GJ</div>
+            <div>
+              <strong id="accountName">Your workspace</strong
+              ><small id="gmailStatus">Gmail disconnected</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <main>
+        <header class="topbar">
+          <div class="crumb">
+            Workspace <span>/</span> <b id="breadcrumb">Applications</b>
+          </div>
+          <button class="secondary connect" id="topConnect">
+            Connect Gmail
+          </button>
+        </header>
+        <section id="mainContent"></section>
+      </main>
+    </div>
+    <dialog id="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalSubtitle"></p>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close dialog">
+          ×
+        </button>
+      </div>
+      <div id="modalContent"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js?v=20261230-10" defer></script>
+  </body>
+</html>
